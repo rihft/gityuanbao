@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:35:15.339357Z",
+  "updatedAt": "2026-12-14T19:23:01.306940Z",
   "state": "success",
   "totalItems": 300,
   "sources": [
@@ -9,8 +9,8 @@
       "state": "success",
       "fetchedCount": 10,
       "importedCount": 10,
-      "newCount": 10,
-      "checkedAt": "2026-12-14T17:35:15.339357Z"
+      "newCount": 0,
+      "checkedAt": "2026-12-14T19:23:01.306940Z"
     },
     {
       "sourceId": "techcrunch-ai",
@@ -19,16 +19,16 @@
       "fetchedCount": 20,
       "importedCount": 20,
       "newCount": 1,
-      "checkedAt": "2026-12-14T17:35:15.339357Z"
+      "checkedAt": "2026-12-14T19:23:01.306940Z"
     },
     {
       "sourceId": "openai-blog",
       "sourceName": "OpenAI 官方博客",
       "state": "success",
-      "fetchedCount": 1460,
+      "fetchedCount": 1462,
       "importedCount": 100,
-      "newCount": 1,
-      "checkedAt": "2026-12-14T17:35:15.339357Z"
+      "newCount": 2,
+      "checkedAt": "2026-12-14T19:23:01.306940Z"
     }
   ]
 }
