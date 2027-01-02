@@ -1,14 +1,16 @@
 {
-  "updatedAt": "2027-01-02T01:29:18.588444Z",
-  "state": "partial",
+  "updatedAt": "2027-01-02T08:25:28.000536Z",
+  "state": "success",
   "totalItems": 300,
   "sources": [
     {
       "sourceId": "qbitai",
       "sourceName": "量子位",
-      "state": "failed",
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>",
-      "checkedAt": "2027-01-02T01:29:18.588444Z"
+      "state": "success",
+      "fetchedCount": 10,
+      "importedCount": 10,
+      "newCount": 2,
+      "checkedAt": "2027-01-02T08:25:28.000536Z"
     },
     {
       "sourceId": "techcrunch-ai",
@@ -17,7 +19,7 @@
       "fetchedCount": 20,
       "importedCount": 20,
       "newCount": 0,
-      "checkedAt": "2027-01-02T01:29:18.588444Z"
+      "checkedAt": "2027-01-02T08:25:28.000536Z"
     },
     {
       "sourceId": "openai-blog",
@@ -26,7 +28,7 @@
       "fetchedCount": 1492,
       "importedCount": 100,
       "newCount": 0,
-      "checkedAt": "2027-01-02T01:29:18.588444Z"
+      "checkedAt": "2027-01-02T08:25:28.000536Z"
     }
   ]
 }
